@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://printlab3d-official.github.io/sitemap.xml

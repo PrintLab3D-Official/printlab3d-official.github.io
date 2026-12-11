@@ -1,0 +1,6 @@
+Contact: mailto:PrintLab3D@outlook.com.au
+Contact: https://discord.gg/n8M3V4SaHJ
+Expires: 2027-10-14T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://printlab3d-official.github.io/.well-known/security.txt
+Policy: https://printlab3d-official.github.io/privacy.html
